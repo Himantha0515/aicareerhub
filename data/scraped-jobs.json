@@ -1,7 +1,41 @@
 {
-  "updatedAt": "2026-12-19T05:31:15.252Z",
-  "count": 483,
+  "updatedAt": "2026-12-20T05:24:59.827Z",
+  "count": 482,
   "jobs": [
+    {
+      "id": "gh-okta-8242449",
+      "title": "Senior software engineer",
+      "company": "Okta",
+      "location": "Bengaluru, India",
+      "tags": [
+        "Backend"
+      ],
+      "jobType": "Full-time",
+      "applyUrl": "https://www.okta.com/company/careers/job-listing/?gh_jid=8242449",
+      "postedAt": "2026-12-19T09:19:09.000Z",
+      "source": "Okta careers",
+      "description": [
+        "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence. This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk. The Role&nbsp; We seek a knowledgeable and research-focused Security Engineer to join a new Advanced Threat Protection team within Auth0 Customer Identity. This role does two things at once: it researches how attackers will use AI against identity systems, and it researches and bu"
+      ],
+      "companyType": "product"
+    },
+    {
+      "id": "gh-gitlab-8478405002",
+      "title": "Engineering Manager, SSCS: Supply Chain",
+      "company": "GitLab",
+      "location": "Bangalore, India; Remote, India; Remote, Israel; Remote, Poland; Remote, United Kingdom",
+      "tags": [
+        "Engineering"
+      ],
+      "jobType": "Full-time",
+      "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8478405002",
+      "postedAt": "2026-12-19T08:22:56.000Z",
+      "source": "GitLab careers",
+      "description": [
+        "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values&nbsp;and continuous knowledge exchange,"
+      ],
+      "companyType": "product"
+    },
     {
       "id": "gh-airbnb-8394382",
       "title": "Engineering Manager, External Search & AI Optimization",
@@ -16,6 +50,23 @@
       "source": "Airbnb careers",
       "description": [
         "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way. The Community You Will Join: The Growth Platform (Marketing Technology) team’s vision is to drive long term sustainable growth for the Airbnb community. Our mission is to build best-in-class agentic systems, and capabilities to support the growth of all Airbnb products, current and future.&nbsp; The External Search & AI Optimization team's mission is to make Airbnb the most visible and trusted destination wherever people search for tr"
+      ],
+      "companyType": "product"
+    },
+    {
+      "id": "gh-coinbase-8443733",
+      "title": "Software Engineer",
+      "company": "Coinbase",
+      "location": "Remote - USA",
+      "tags": [
+        "Backend"
+      ],
+      "jobType": "Full-time",
+      "applyUrl": "https://www.coinbase.com/careers/positions/8443733?gh_jid=8443733",
+      "postedAt": "2026-12-18T22:02:27.000Z",
+      "source": "Coinbase careers",
+      "description": [
+        "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions. We're hiring a Software Engineer to join the VM Platform team, which owns Coinbas"
       ],
       "companyType": "product"
     },
@@ -241,6 +292,23 @@
       "companyType": "product"
     },
     {
+      "id": "gh-gitlab-8952867002",
+      "title": "Intermediate Backend Engineer",
+      "company": "GitLab",
+      "location": "Remote, Canada; Remote, United States",
+      "tags": [
+        "Backend"
+      ],
+      "jobType": "Full-time",
+      "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8952867002",
+      "postedAt": "2026-12-18T21:06:59.000Z",
+      "source": "GitLab careers",
+      "description": [
+        "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values&nbsp;and continuous knowledge exchange,"
+      ],
+      "companyType": "product"
+    },
+    {
       "id": "gh-gitlab-8955478002",
       "title": "Intermediate Backend Engineer",
       "company": "GitLab",
@@ -267,23 +335,6 @@
       ],
       "jobType": "Full-time",
       "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8955470002",
-      "postedAt": "2026-12-18T21:06:59.000Z",
-      "source": "GitLab careers",
-      "description": [
-        "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values&nbsp;and continuous knowledge exchange,"
-      ],
-      "companyType": "product"
-    },
-    {
-      "id": "gh-gitlab-8952867002",
-      "title": "Intermediate Backend Engineer",
-      "company": "GitLab",
-      "location": "Remote, Canada; Remote, United States",
-      "tags": [
-        "Backend"
-      ],
-      "jobType": "Full-time",
-      "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8952867002",
       "postedAt": "2026-12-18T21:06:59.000Z",
       "source": "GitLab careers",
       "description": [
@@ -411,6 +462,23 @@
       "companyType": "product"
     },
     {
+      "id": "gh-gitlab-8955472002",
+      "title": "Senior Backend Engineer",
+      "company": "GitLab",
+      "location": "Remote, United Kingdom",
+      "tags": [
+        "Backend"
+      ],
+      "jobType": "Full-time",
+      "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8955472002",
+      "postedAt": "2026-12-18T21:06:59.000Z",
+      "source": "GitLab careers",
+      "description": [
+        "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values&nbsp;and continuous knowledge exchange,"
+      ],
+      "companyType": "product"
+    },
+    {
       "id": "gh-gitlab-8979358002",
       "title": "Senior Backend Engineer",
       "company": "GitLab",
@@ -437,23 +505,6 @@
       ],
       "jobType": "Full-time",
       "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8952874002",
-      "postedAt": "2026-12-18T21:06:59.000Z",
-      "source": "GitLab careers",
-      "description": [
-        "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values&nbsp;and continuous knowledge exchange,"
-      ],
-      "companyType": "product"
-    },
-    {
-      "id": "gh-gitlab-8955472002",
-      "title": "Senior Backend Engineer",
-      "company": "GitLab",
-      "location": "Remote, United Kingdom",
-      "tags": [
-        "Backend"
-      ],
-      "jobType": "Full-time",
-      "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8955472002",
       "postedAt": "2026-12-18T21:06:59.000Z",
       "source": "GitLab careers",
       "description": [
@@ -615,6 +666,23 @@
       "companyType": "product"
     },
     {
+      "id": "gh-gitlab-8973240002",
+      "title": "Senior Staff SRE, Architecture Engineering: Hosted Runners",
+      "company": "GitLab",
+      "location": "Remote, Canada",
+      "tags": [
+        "Backend"
+      ],
+      "jobType": "Full-time",
+      "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8973240002",
+      "postedAt": "2026-12-18T21:06:59.000Z",
+      "source": "GitLab careers",
+      "description": [
+        "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values&nbsp;and continuous knowledge exchange,"
+      ],
+      "companyType": "product"
+    },
+    {
       "id": "gh-gitlab-8932489002",
       "title": "Senior Staff SRE, Architecture Engineering: Hosted Runners",
       "company": "GitLab",
@@ -641,23 +709,6 @@
       ],
       "jobType": "Full-time",
       "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8973239002",
-      "postedAt": "2026-12-18T21:06:59.000Z",
-      "source": "GitLab careers",
-      "description": [
-        "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values&nbsp;and continuous knowledge exchange,"
-      ],
-      "companyType": "product"
-    },
-    {
-      "id": "gh-gitlab-8973240002",
-      "title": "Senior Staff SRE, Architecture Engineering: Hosted Runners",
-      "company": "GitLab",
-      "location": "Remote, Canada",
-      "tags": [
-        "Backend"
-      ],
-      "jobType": "Full-time",
-      "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8973240002",
       "postedAt": "2026-12-18T21:06:59.000Z",
       "source": "GitLab careers",
       "description": [
@@ -1091,6 +1142,23 @@
       "companyType": "product"
     },
     {
+      "id": "gh-pinterest-8240355",
+      "title": "Staff Machine Learning Engineer",
+      "company": "Pinterest",
+      "location": "San Francisco, CA, US; Remote, US",
+      "tags": [
+        "Machine Learning"
+      ],
+      "jobType": "Full-time",
+      "applyUrl": "https://www.pinterestcareers.com/jobs/?gh_jid=8240355",
+      "postedAt": "2026-12-18T16:18:52.000Z",
+      "source": "Pinterest careers",
+      "description": [
+        "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product. Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other’s unique experiences and embrace the&nbsp; flexibility to do your best work. Creating a career you love? It’s Possible. At Pinterest, AI isn't just a feature, it's a powerful partner that augments our creativity and amplifies our impact, and we’re looking for candidates who are excited to be a part of that. To get a complete picture of your experie"
+      ],
+      "companyType": "product"
+    },
+    {
       "id": "gh-pinterest-8230775",
       "title": "Staff Security Software Engineer, Detection & Response",
       "company": "Pinterest",
@@ -1295,23 +1363,6 @@
       "companyType": "product"
     },
     {
-      "id": "gh-pinterest-8015543",
-      "title": "Staff Machine Learning Engineer",
-      "company": "Pinterest",
-      "location": "San Francisco, CA, US; Remote, US",
-      "tags": [
-        "Machine Learning"
-      ],
-      "jobType": "Full-time",
-      "applyUrl": "https://www.pinterestcareers.com/jobs/?gh_jid=8015543",
-      "postedAt": "2026-12-18T16:18:51.000Z",
-      "source": "Pinterest careers",
-      "description": [
-        "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product. Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other’s unique experiences and embrace the&nbsp; flexibility to do your best work. Creating a career you love? It’s Possible. At Pinterest, AI isn't just a feature, it's a powerful partner that augments our creativity and amplifies our impact, and we’re looking for candidates who are excited to be a part of that. To get a complete picture of your experie"
-      ],
-      "companyType": "product"
-    },
-    {
       "id": "gh-pinterest-7832348",
       "title": "Staff Software Engineer, Batch Processing Platform",
       "company": "Pinterest",
@@ -1448,6 +1499,23 @@
       "companyType": "product"
     },
     {
+      "id": "gh-twilio-8258581",
+      "title": "Staff Machine Learning Engineer",
+      "company": "Twilio",
+      "location": "Remote - Ontario, Canada (DNU)",
+      "tags": [
+        "Machine Learning"
+      ],
+      "jobType": "Full-time",
+      "applyUrl": "https://job-boards.greenhouse.io/twilio/jobs/8258581",
+      "postedAt": "2026-12-18T15:30:09.000Z",
+      "source": "Twilio careers",
+      "description": [
+        "Who we are&nbsp; At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to &nbsp;hundreds of thousands of businesses&nbsp; and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands. . Hiring and how we work We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring "
+      ],
+      "companyType": "product"
+    },
+    {
       "id": "gh-twilio-8108771",
       "title": "Software Engineer (DevOps Observability)",
       "company": "Twilio",
@@ -1475,23 +1543,6 @@
       "jobType": "Full-time",
       "applyUrl": "https://job-boards.greenhouse.io/twilio/jobs/8258593",
       "postedAt": "2026-12-18T15:28:50.000Z",
-      "source": "Twilio careers",
-      "description": [
-        "Who we are&nbsp; At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to &nbsp;hundreds of thousands of businesses&nbsp; and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands. . Hiring and how we work We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring "
-      ],
-      "companyType": "product"
-    },
-    {
-      "id": "gh-twilio-8258589",
-      "title": "Staff Machine Learning Engineer",
-      "company": "Twilio",
-      "location": "Remote - Ontario, Canada (DNU)",
-      "tags": [
-        "Machine Learning"
-      ],
-      "jobType": "Full-time",
-      "applyUrl": "https://job-boards.greenhouse.io/twilio/jobs/8258589",
-      "postedAt": "2026-12-18T15:28:48.000Z",
       "source": "Twilio careers",
       "description": [
         "Who we are&nbsp; At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to &nbsp;hundreds of thousands of businesses&nbsp; and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands. . Hiring and how we work We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring "
@@ -1567,15 +1618,15 @@
       "companyType": "product"
     },
     {
-      "id": "gh-dropbox-8328492",
+      "id": "gh-dropbox-8328489",
       "title": "FDE & AI Platform Engineering Manager, Corp IT",
       "company": "Dropbox",
-      "location": "Remote - Canada: Select locations",
+      "location": "Remote - Mexico",
       "tags": [
         "Backend"
       ],
       "jobType": "Full-time",
-      "applyUrl": "https://jobs.dropbox.com/listing/8328492?gh_jid=8328492",
+      "applyUrl": "https://jobs.dropbox.com/listing/8328489?gh_jid=8328489",
       "postedAt": "2026-12-18T15:24:06.000Z",
       "source": "Dropbox careers",
       "description": [
@@ -1601,36 +1652,19 @@
       "companyType": "product"
     },
     {
-      "id": "gh-dropbox-8328489",
+      "id": "gh-dropbox-8328492",
       "title": "FDE & AI Platform Engineering Manager, Corp IT",
       "company": "Dropbox",
-      "location": "Remote - Mexico",
+      "location": "Remote - Canada: Select locations",
       "tags": [
         "Backend"
       ],
       "jobType": "Full-time",
-      "applyUrl": "https://jobs.dropbox.com/listing/8328489?gh_jid=8328489",
+      "applyUrl": "https://jobs.dropbox.com/listing/8328492?gh_jid=8328492",
       "postedAt": "2026-12-18T15:24:06.000Z",
       "source": "Dropbox careers",
       "description": [
         "Role Description As the FDE & AI Platform Manager on Dropbox’s AI, Automations and Systems Engineering team, you’ll lead Forward Deployed Engineers and AI Platform Engineers who build solutions for Finance, Go-to-Market, Customer Experience, People, and Security. Your team will take use cases from intake to production, reducing manual work and cycle times and measuring the impact of what it ships. You’ll also build and lead the function that operates, governs, and drives adoption of Dropbox’s enterprise AI and automation platforms, including ChatGPT Enterprise, Claude, Gemini, Replit, Workato, Zapier, and UiPath. You’ll stay hands-on in solution design while advising leadership on which platforms to adopt, expand, or consolidate. Our Engineering Career Framework is viewable by anyone outsi"
-      ],
-      "companyType": "product"
-    },
-    {
-      "id": "gh-dropbox-8301489",
-      "title": "Senior Atlassian Cloud Engineer, Confluence & AI Enablement",
-      "company": "Dropbox",
-      "location": "Remote - US: Select locations",
-      "tags": [
-        "Engineering"
-      ],
-      "jobType": "Full-time",
-      "applyUrl": "https://jobs.dropbox.com/listing/8301489?gh_jid=8301489",
-      "postedAt": "2026-12-18T15:24:06.000Z",
-      "source": "Dropbox careers",
-      "description": [
-        "Role Description Dropbox is looking for a Senior Atlassian Cloud Engineer to help shape the future of enterprise knowledge and collaboration. As part of our Corporate IT Productivity & Collaboration organization, you'll take a leading role in evolving Confluence Cloud into a well-structured, trusted and AI-ready enterprise knowledge platform. This is more than a traditional Atlassian administration role. You'll own improvements to Confluence architecture, governance, content lifecycle management and automation, ensuring employees can easily find, maintain and trust the information they need. You'll also partner closely with our Enterprise Context Architect to prepare Confluence content for AI-powered search, Atlassian Rovo, intelligent agents and emerging enterprise AI experiences. While C"
       ],
       "companyType": "product"
     },
@@ -1652,19 +1686,19 @@
       "companyType": "product"
     },
     {
-      "id": "gh-dropbox-8328529",
-      "title": "Senior Atlassian Cloud Engineer, Jira Service Management",
+      "id": "gh-dropbox-8301489",
+      "title": "Senior Atlassian Cloud Engineer, Confluence & AI Enablement",
       "company": "Dropbox",
       "location": "Remote - US: Select locations",
       "tags": [
         "Engineering"
       ],
       "jobType": "Full-time",
-      "applyUrl": "https://jobs.dropbox.com/listing/8328529?gh_jid=8328529",
+      "applyUrl": "https://jobs.dropbox.com/listing/8301489?gh_jid=8301489",
       "postedAt": "2026-12-18T15:24:06.000Z",
       "source": "Dropbox careers",
       "description": [
-        "Role Description Our Corporate IT team is seeking Senior Atlassian Cloud Administrators to help design, build and evolve our enterprise Atlassian ecosystem, with a particular focus on Jira Service Management (JSM). Dropbox is entering an exciting phase of platform evolution as we expand our use of Atlassian Cloud to improve service management, collaboration, automation and employee experience. In this role, you'll design and implement scalable JSM capabilities, including service workflows, portals, automation, integrations, asset management and AI-powered support experiences. You'll also contribute to the broader Atlassian platform, helping improve governance, reliability, security and standardization across Jira Cloud, Confluence and related technologies. This is a hands-on senior enginee"
+        "Role Description Dropbox is looking for a Senior Atlassian Cloud Engineer to help shape the future of enterprise knowledge and collaboration. As part of our Corporate IT Productivity & Collaboration organization, you'll take a leading role in evolving Confluence Cloud into a well-structured, trusted and AI-ready enterprise knowledge platform. This is more than a traditional Atlassian administration role. You'll own improvements to Confluence architecture, governance, content lifecycle management and automation, ensuring employees can easily find, maintain and trust the information they need. You'll also partner closely with our Enterprise Context Architect to prepare Confluence content for AI-powered search, Atlassian Rovo, intelligent agents and emerging enterprise AI experiences. While C"
       ],
       "companyType": "product"
     },
@@ -1686,19 +1720,19 @@
       "companyType": "product"
     },
     {
-      "id": "gh-dropbox-8328520",
+      "id": "gh-dropbox-8328529",
       "title": "Senior Atlassian Cloud Engineer, Jira Service Management",
       "company": "Dropbox",
-      "location": "Remote - Poland",
+      "location": "Remote - US: Select locations",
       "tags": [
         "Engineering"
       ],
       "jobType": "Full-time",
-      "applyUrl": "https://jobs.dropbox.com/listing/8328520?gh_jid=8328520",
+      "applyUrl": "https://jobs.dropbox.com/listing/8328529?gh_jid=8328529",
       "postedAt": "2026-12-18T15:24:06.000Z",
       "source": "Dropbox careers",
       "description": [
-        "Role Description As a Senior Atlassian Cloud Engineer at Dropbox, you will design, build, and evolve the platforms that help our employees collaborate and get support. With a focus on Jira Service Management (JSM), you will own solutions that simplify service delivery, automate manual processes, and improve the employee experience. You will lead the design and implementation of service workflows, portals, integrations, asset management, and AI-powered support experiences. Your work will also strengthen the security, reliability, and governance of our broader Atlassian ecosystem, including Jira Cloud and Confluence. Partnering with Engineering, Corporate IT, Security, and other stakeholders, you will translate complex needs into scalable, maintainable solutions. You will take projects from "
+        "Role Description Our Corporate IT team is seeking Senior Atlassian Cloud Administrators to help design, build and evolve our enterprise Atlassian ecosystem, with a particular focus on Jira Service Management (JSM). Dropbox is entering an exciting phase of platform evolution as we expand our use of Atlassian Cloud to improve service management, collaboration, automation and employee experience. In this role, you'll design and implement scalable JSM capabilities, including service workflows, portals, automation, integrations, asset management and AI-powered support experiences. You'll also contribute to the broader Atlassian platform, helping improve governance, reliability, security and standardization across Jira Cloud, Confluence and related technologies. This is a hands-on senior enginee"
       ],
       "companyType": "product"
     },
@@ -1720,6 +1754,23 @@
       "companyType": "product"
     },
     {
+      "id": "gh-dropbox-8328520",
+      "title": "Senior Atlassian Cloud Engineer, Jira Service Management",
+      "company": "Dropbox",
+      "location": "Remote - Poland",
+      "tags": [
+        "Engineering"
+      ],
+      "jobType": "Full-time",
+      "applyUrl": "https://jobs.dropbox.com/listing/8328520?gh_jid=8328520",
+      "postedAt": "2026-12-18T15:24:06.000Z",
+      "source": "Dropbox careers",
+      "description": [
+        "Role Description As a Senior Atlassian Cloud Engineer at Dropbox, you will design, build, and evolve the platforms that help our employees collaborate and get support. With a focus on Jira Service Management (JSM), you will own solutions that simplify service delivery, automate manual processes, and improve the employee experience. You will lead the design and implementation of service workflows, portals, integrations, asset management, and AI-powered support experiences. Your work will also strengthen the security, reliability, and governance of our broader Atlassian ecosystem, including Jira Cloud and Confluence. Partnering with Engineering, Corporate IT, Security, and other stakeholders, you will translate complex needs into scalable, maintainable solutions. You will take projects from "
+      ],
+      "companyType": "product"
+    },
+    {
       "id": "gh-dropbox-6330333",
       "title": "Senior Backend Product Software Engineer",
       "company": "Dropbox",
@@ -1733,6 +1784,23 @@
       "source": "Dropbox careers",
       "description": [
         "Role Description As a Product Engineer at Dropbox, you will play a pivotal role in shaping the future of collaboration and file sharing. Your responsibilities will revolve around developing and enhancing our suite of Dropbox Products to deliver exceptional user experiences. You will work closely with cross-functional teams, turning innovative ideas into robust, scalable, and user-friendly features. This year, Dropbox is on a mission to expedite the creation and implementation of AI-enable products by providing a comprehensive AI technology stack that facilitates speedy prototyping and reliable deployment of AI-driven functionalities. Our Engineering Career Framework is viewable by anyone outside the company and describes what’s expected for our engineers at each of our career levels. Check"
+      ],
+      "companyType": "product"
+    },
+    {
+      "id": "gh-dropbox-8356941",
+      "title": "Senior Client Platform Engineer, Endpoint Platform & Automation",
+      "company": "Dropbox",
+      "location": "Remote - US: Select locations",
+      "tags": [
+        "Backend"
+      ],
+      "jobType": "Full-time",
+      "applyUrl": "https://jobs.dropbox.com/listing/8356941?gh_jid=8356941",
+      "postedAt": "2026-12-18T15:24:06.000Z",
+      "source": "Dropbox careers",
+      "description": [
+        "Role Description As a Senior Client Platform Engineer on CorpFleet Engineering, you will lead the migration to FleetDM and build the shared platform capabilities that support dependable endpoint operations. You will combine hands-on engineering with technical planning, partnering with Windows, macOS, and Linux engineers to introduce changes safely across a distributed environment. You will develop automation, integrations, and configuration-as-code workflows, validate platform capabilities, and guide phased adoption. Beyond migration, you will improve platform reliability, visibility, and maintainability, helping the team reduce manual work and operate the service with shared ownership. You will partner with Security, IAM, CorpInfra, and support teams to resolve dependencies and make pract"
       ],
       "companyType": "product"
     },
@@ -1771,19 +1839,19 @@
       "companyType": "product"
     },
     {
-      "id": "gh-dropbox-8356941",
-      "title": "Senior Client Platform Engineer, Endpoint Platform & Automation",
+      "id": "gh-dropbox-8280093",
+      "title": "Senior Corporate Enterprise Platform Engineer, Windows",
       "company": "Dropbox",
       "location": "Remote - US: Select locations",
       "tags": [
         "Backend"
       ],
       "jobType": "Full-time",
-      "applyUrl": "https://jobs.dropbox.com/listing/8356941?gh_jid=8356941",
+      "applyUrl": "https://jobs.dropbox.com/listing/8280093?gh_jid=8280093",
       "postedAt": "2026-12-18T15:24:06.000Z",
       "source": "Dropbox careers",
       "description": [
-        "Role Description As a Senior Client Platform Engineer on CorpFleet Engineering, you will lead the migration to FleetDM and build the shared platform capabilities that support dependable endpoint operations. You will combine hands-on engineering with technical planning, partnering with Windows, macOS, and Linux engineers to introduce changes safely across a distributed environment. You will develop automation, integrations, and configuration-as-code workflows, validate platform capabilities, and guide phased adoption. Beyond migration, you will improve platform reliability, visibility, and maintainability, helping the team reduce manual work and operate the service with shared ownership. You will partner with Security, IAM, CorpInfra, and support teams to resolve dependencies and make pract"
+        "Role Description As a Senior Client Platform Engineer on CorpFleet Engineering, you will own and improve Dropbox’s Windows endpoint platform. You will bring deep Windows and Intune expertise, make patching and application delivery more reliable, and build automation that reduces recurring work for the team. This is a hands-on role combining Windows technical ownership with the development of a more code-managed endpoint platform. You will help evaluate and adopt FleetDM, osquery, infrastructure-as-code, and GitOps practices where they improve reliability, visibility, and maintainability. You will strengthen the current environment while building and validating the path forward—not assume that replacing a tool is the answer. You will work with CorpInfra, IAM, Security, and support teams to "
       ],
       "companyType": "product"
     },
@@ -1797,23 +1865,6 @@
       ],
       "jobType": "Full-time",
       "applyUrl": "https://jobs.dropbox.com/listing/8280094?gh_jid=8280094",
-      "postedAt": "2026-12-18T15:24:06.000Z",
-      "source": "Dropbox careers",
-      "description": [
-        "Role Description As a Senior Client Platform Engineer on CorpFleet Engineering, you will own and improve Dropbox’s Windows endpoint platform. You will bring deep Windows and Intune expertise, make patching and application delivery more reliable, and build automation that reduces recurring work for the team. This is a hands-on role combining Windows technical ownership with the development of a more code-managed endpoint platform. You will help evaluate and adopt FleetDM, osquery, infrastructure-as-code, and GitOps practices where they improve reliability, visibility, and maintainability. You will strengthen the current environment while building and validating the path forward—not assume that replacing a tool is the answer. You will work with CorpInfra, IAM, Security, and support teams to "
-      ],
-      "companyType": "product"
-    },
-    {
-      "id": "gh-dropbox-8280093",
-      "title": "Senior Corporate Enterprise Platform Engineer, Windows",
-      "company": "Dropbox",
-      "location": "Remote - US: Select locations",
-      "tags": [
-        "Backend"
-      ],
-      "jobType": "Full-time",
-      "applyUrl": "https://jobs.dropbox.com/listing/8280093?gh_jid=8280093",
       "postedAt": "2026-12-18T15:24:06.000Z",
       "source": "Dropbox careers",
       "description": [
@@ -2366,23 +2417,6 @@
       "companyType": "product"
     },
     {
-      "id": "gh-okta-8242443",
-      "title": "Senior Software Engineer - Advanced Threat Protection",
-      "company": "Okta",
-      "location": "Bengaluru",
-      "tags": [
-        "Backend"
-      ],
-      "jobType": "Full-time",
-      "applyUrl": "https://www.okta.com/company/careers/job-listing/?gh_jid=8242443",
-      "postedAt": "2026-12-16T17:02:55.000Z",
-      "source": "Okta careers",
-      "description": [
-        "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence. This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk. The Role&nbsp; We seek a knowledgeable and research-focused Security Engineer to join a new Advanced Threat Protection team within Auth0 Customer Identity. This role does two things at once: it researches how attackers will use AI against identity systems, and it researches and bu"
-      ],
-      "companyType": "product"
-    },
-    {
       "id": "gh-reddit-7131934",
       "title": "Machine Learning Engineer",
       "company": "Reddit",
@@ -2740,40 +2774,6 @@
       "companyType": "product"
     },
     {
-      "id": "gh-databricks-8892971002",
-      "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-      "company": "Databricks",
-      "location": "Remote - Germany",
-      "tags": [
-        "GenAI"
-      ],
-      "jobType": "Full-time",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
-      "postedAt": "2026-12-16T00:05:11.000Z",
-      "source": "Databricks careers",
-      "description": [
-        "REQ ID: FEQ227R147 Location: Germany (Remote/Hybrid) - will require travel across Europe Recruiter: Dina Hussain About the Role We are looking for a Lead Solution Architect focused on Generative AI to support our EMEA Emerging Digital Natives and Startups business unit — one of the fastest-moving, most technically ambitious patches in EMEA. Our customers are digital-native and cloud-native companies who build on the frontier: they adopt GenAI early, scale fast, and expect their technical partners to be as sharp as their own engineers. You will be the go-to expert our Account Teams and customers turn to when a GenAI or LLM use case needs to move from an ambitious idea to a production-grade reality across our high-growth accounts. This is a highly technical, customer-facing individual contri"
-      ],
-      "companyType": "product"
-    },
-    {
-      "id": "gh-databricks-8892968002",
-      "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-      "company": "Databricks",
-      "location": "Remote - Sweden",
-      "tags": [
-        "GenAI"
-      ],
-      "jobType": "Full-time",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892968002",
-      "postedAt": "2026-12-16T00:05:11.000Z",
-      "source": "Databricks careers",
-      "description": [
-        "REQ ID: FEQ227R147 Location: Sweden (Remote/Hybrid) - will require travel across Europe Recruiter: Dina Hussain About the Role We are looking for a Lead Solution Architect focused on Generative AI to support our EMEA Emerging Digital Natives and Startups business unit — one of the fastest-moving, most technically ambitious patches in EMEA. Our customers are digital-native and cloud-native companies who build on the frontier: they adopt GenAI early, scale fast, and expect their technical partners to be as sharp as their own engineers. You will be the go-to expert our Account Teams and customers turn to when a GenAI or LLM use case needs to move from an ambitious idea to a production-grade reality across our high-growth accounts. This is a highly technical, customer-facing individual contrib"
-      ],
-      "companyType": "product"
-    },
-    {
       "id": "gh-databricks-8892970002",
       "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
       "company": "Databricks",
@@ -2791,6 +2791,23 @@
       "companyType": "product"
     },
     {
+      "id": "gh-databricks-8892971002",
+      "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
+      "company": "Databricks",
+      "location": "Remote - Germany",
+      "tags": [
+        "GenAI"
+      ],
+      "jobType": "Full-time",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
+      "postedAt": "2026-12-16T00:05:11.000Z",
+      "source": "Databricks careers",
+      "description": [
+        "REQ ID: FEQ227R147 Location: Germany (Remote/Hybrid) - will require travel across Europe Recruiter: Dina Hussain About the Role We are looking for a Lead Solution Architect focused on Generative AI to support our EMEA Emerging Digital Natives and Startups business unit — one of the fastest-moving, most technically ambitious patches in EMEA. Our customers are digital-native and cloud-native companies who build on the frontier: they adopt GenAI early, scale fast, and expect their technical partners to be as sharp as their own engineers. You will be the go-to expert our Account Teams and customers turn to when a GenAI or LLM use case needs to move from an ambitious idea to a production-grade reality across our high-growth accounts. This is a highly technical, customer-facing individual contri"
+      ],
+      "companyType": "product"
+    },
+    {
       "id": "gh-databricks-8403943002",
       "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
       "company": "Databricks",
@@ -2804,6 +2821,23 @@
       "source": "Databricks careers",
       "description": [
         "REQ ID: FEQ227R147 Location: United Kingdom (Remote/Hybrid — London or UK-based) Recruiter: Dina Hussain About the Role We are looking for a Lead Solution Architect focused on Generative AI to support our EMEA Emerging Digital Natives and Startups business unit — one of the fastest-moving, most technically ambitious patches in EMEA. Our customers are digital-native and cloud-native companies who build on the frontier: they adopt GenAI early, scale fast, and expect their technical partners to be as sharp as their own engineers. You will be the go-to expert our Account Teams and customers turn to when a GenAI or LLM use case needs to move from an ambitious idea to a production-grade reality across our high-growth accounts. This is a highly technical, customer-facing individual contributor ro"
+      ],
+      "companyType": "product"
+    },
+    {
+      "id": "gh-databricks-8892968002",
+      "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
+      "company": "Databricks",
+      "location": "Remote - Sweden",
+      "tags": [
+        "GenAI"
+      ],
+      "jobType": "Full-time",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892968002",
+      "postedAt": "2026-12-16T00:05:11.000Z",
+      "source": "Databricks careers",
+      "description": [
+        "REQ ID: FEQ227R147 Location: Sweden (Remote/Hybrid) - will require travel across Europe Recruiter: Dina Hussain About the Role We are looking for a Lead Solution Architect focused on Generative AI to support our EMEA Emerging Digital Natives and Startups business unit — one of the fastest-moving, most technically ambitious patches in EMEA. Our customers are digital-native and cloud-native companies who build on the frontier: they adopt GenAI early, scale fast, and expect their technical partners to be as sharp as their own engineers. You will be the go-to expert our Account Teams and customers turn to when a GenAI or LLM use case needs to move from an ambitious idea to a production-grade reality across our high-growth accounts. This is a highly technical, customer-facing individual contrib"
       ],
       "companyType": "product"
     },
@@ -3881,23 +3915,6 @@
       "companyType": "product"
     },
     {
-      "id": "gh-coinbase-8351163",
-      "title": "Senior Software Engineer, Backend (Consumer - Risk)",
-      "company": "Coinbase",
-      "location": "Remote - USA",
-      "tags": [
-        "Backend"
-      ],
-      "jobType": "Full-time",
-      "applyUrl": "https://www.coinbase.com/careers/positions/8351163?gh_jid=8351163",
-      "postedAt": "2026-12-14T17:23:13.000Z",
-      "source": "Coinbase careers",
-      "description": [
-        "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions. Senior Software Engineer, Backend (Consumer - Risk) As a Senior Software Engineer"
-      ],
-      "companyType": "product"
-    },
-    {
       "id": "gh-coinbase-7930686",
       "title": "Senior Software Engineer, Backend (Consumer - Risk)",
       "company": "Coinbase",
@@ -3911,6 +3928,23 @@
       "source": "Coinbase careers",
       "description": [
         "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions. As a Senior Software Engineer on the Risk Engineering team within the Consumer & "
+      ],
+      "companyType": "product"
+    },
+    {
+      "id": "gh-coinbase-8351163",
+      "title": "Senior Software Engineer, Backend (Consumer - Risk)",
+      "company": "Coinbase",
+      "location": "Remote - USA",
+      "tags": [
+        "Backend"
+      ],
+      "jobType": "Full-time",
+      "applyUrl": "https://www.coinbase.com/careers/positions/8351163?gh_jid=8351163",
+      "postedAt": "2026-12-14T17:23:13.000Z",
+      "source": "Coinbase careers",
+      "description": [
+        "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions. Senior Software Engineer, Backend (Consumer - Risk) As a Senior Software Engineer"
       ],
       "companyType": "product"
     },
@@ -3979,6 +4013,23 @@
       "source": "Okta careers",
       "description": [
         "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence. This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk. About Okta: The Okta Agentic Services Team is at the forefront of AI integration, building the next generation of tools that empower customers to seamlessly utilize Okta alongside AI Agents. Our primary mission is pioneering robust infrastructure using the Model Context Protocol ("
+      ],
+      "companyType": "product"
+    },
+    {
+      "id": "gh-mongodb-8323897",
+      "title": "Senior Software Engineer",
+      "company": "MongoDB",
+      "location": "Gurugram",
+      "tags": [
+        "Backend"
+      ],
+      "jobType": "Full-time",
+      "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8323897",
+      "postedAt": "2026-12-14T14:06:41.000Z",
+      "source": "MongoDB careers",
+      "description": [
+        "The Application Modernization Platform (AMP) team is dedicated to solving one of the industry's biggest challenges: transforming rigid, legacy applications that suffer from poor scalability and high operating costs into modern, microservices-based architectures on MongoDB. An important aspect of this is Data Migration. MongoDB is building a world-class team in India to build tooling that helps customers migrate their data from legacy relational databases to MongoDB in real-time. As companies modernise their application and data ecosystems, they are increasingly drawn to the flexibility and scalability of the document model. The tools developed by the Data Migration team are critical in this journey, helping customers with schema modeling, initial data loads, and continuous data synchroniza"
       ],
       "companyType": "product"
     },
@@ -4392,7 +4443,7 @@
       "companyType": "product"
     },
     {
-      "id": "gh-okta-8378013",
+      "id": "gh-okta-8395428",
       "title": "Engineering Manager",
       "company": "Okta",
       "location": "Bengaluru",
@@ -4400,7 +4451,7 @@
         "Engineering"
       ],
       "jobType": "Full-time",
-      "applyUrl": "https://www.okta.com/company/careers/job-listing/?gh_jid=8378013",
+      "applyUrl": "https://www.okta.com/company/careers/job-listing/?gh_jid=8395428",
       "postedAt": "2026-12-11T17:37:26.000Z",
       "source": "Okta careers",
       "description": [
@@ -4541,23 +4592,6 @@
       "source": "Okta careers",
       "description": [
         "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence. This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk. The Engineering Opportunity We are looking for an experienced Senior Site Reliability Engineer to join Okta's Emerging Products Group (EPG). Our mission is to build highly reliable, scalable, and secure cloud services that our customers can trust. We embrace an automation-first mi"
-      ],
-      "companyType": "product"
-    },
-    {
-      "id": "gh-okta-8039085",
-      "title": "Senior Software Engineer",
-      "company": "Okta",
-      "location": "Bengaluru, India",
-      "tags": [
-        "Backend"
-      ],
-      "jobType": "Full-time",
-      "applyUrl": "https://www.okta.com/company/careers/job-listing/?gh_jid=8039085",
-      "postedAt": "2026-12-11T17:37:26.000Z",
-      "source": "Okta careers",
-      "description": [
-        "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence. This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk. Job Description Okta is seeking a Senior Software Engineer to build, style, and maintain our documentation site’s frontend, infrastructure, CI/CD pipelines, and publishing processes. You will manage and scale our product and developer documentation platforms and support internal c"
       ],
       "companyType": "product"
     },
@@ -5871,23 +5905,6 @@
       "companyType": "product"
     },
     {
-      "id": "gh-mongodb-8415246",
-      "title": "Senior Software Engineer",
-      "company": "MongoDB",
-      "location": "Gurugram",
-      "tags": [
-        "Backend"
-      ],
-      "jobType": "Full-time",
-      "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8415246",
-      "postedAt": "2026-12-08T19:28:38.000Z",
-      "source": "MongoDB careers",
-      "description": [
-        "MongoDB is seeking a Senior Software Engineer to join the Atlas Clusters Organization. The organization is responsible for building MongoDB Atlas, our database as a service offering and fastest growing product. Atlas allows users to deploy fault-tolerant, secure, globally distributed MongoDB clusters in just minutes. This includes developing software to interface with the three major cloud providers (AWS, Azure, and GCP) in order to bring security, durability, availability, and performance to all deployments of MongoDB. We are forming a new Atlas Clusters team in the Gurugram area. This team will focus on doing the engineering work to improve core functionality of the Atlas Cluster DBaaS product such as provisioning, scaling, and managing Atlas Clusters. The Senior Software Engineer who fi"
-      ],
-      "companyType": "product"
-    },
-    {
       "id": "gh-mongodb-8107301",
       "title": "Senior Software Engineer, AI Framework Integrations",
       "company": "MongoDB",
@@ -6483,23 +6500,6 @@
       "companyType": "product"
     },
     {
-      "id": "gh-coinbase-8431792",
-      "title": "Software Engineer",
-      "company": "Coinbase",
-      "location": "Remote - USA",
-      "tags": [
-        "Backend"
-      ],
-      "jobType": "Full-time",
-      "applyUrl": "https://www.coinbase.com/careers/positions/8431792?gh_jid=8431792",
-      "postedAt": "2026-12-03T18:25:05.000Z",
-      "source": "Coinbase careers",
-      "description": [
-        "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions. Coinbase stores a large amount of digital currency, which makes us a top tier tar"
-      ],
-      "companyType": "product"
-    },
-    {
       "id": "gh-reddit-7731788",
       "title": "Staff Machine Learning Systems Engineer",
       "company": "Reddit",
@@ -6755,19 +6755,19 @@
       "companyType": "product"
     },
     {
-      "id": "gh-reddit-8139781",
-      "title": "Software Engineer, Content Platform",
-      "company": "Reddit",
-      "location": "Remote - United States",
+      "id": "gh-instacart-8141535",
+      "title": "Senior Software Engineer II, Marketing Enablement & Technology",
+      "company": "Instacart",
+      "location": "Canada - Remote (ON, AB, BC, or NS Only)",
       "tags": [
         "Backend"
       ],
       "jobType": "Full-time",
-      "applyUrl": "https://job-boards.greenhouse.io/reddit/jobs/8139781",
-      "postedAt": "2026-12-02T20:03:32.000Z",
-      "source": "Reddit careers",
+      "applyUrl": "https://instacart.careers/job/?gh_jid=8141535",
+      "postedAt": "2026-12-02T18:34:16.000Z",
+      "source": "Instacart careers",
       "description": [
-        "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com . This role is remote friendly. Reddit has a flexible first workforce. Who We Are: The Infrastructure organization enables Reddit to deliver Reliability, Performance and Efficiency, with a single opinionated technology stack. The Content Platform team within Infrastructure additionally focuses on empowering product teams to build the best possib"
+        "We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied needs of our community. We work to deliver an essential service that customers rely on to get their groceries and household goods, while also offering safe and flexible earnings opportunities to Instacart Personal Shoppers. Instacart has become a lifeline for millions of people, and we’re building the team to help push our shopping cart forward. If you’re ready to do the best work of your life, come join our table. Instacart is a Flex First team There’s no one-size "
       ],
       "companyType": "product"
     },
@@ -6781,23 +6781,6 @@
       ],
       "jobType": "Full-time",
       "applyUrl": "https://instacart.careers/job/?gh_jid=8141533",
-      "postedAt": "2026-12-02T18:34:16.000Z",
-      "source": "Instacart careers",
-      "description": [
-        "We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied needs of our community. We work to deliver an essential service that customers rely on to get their groceries and household goods, while also offering safe and flexible earnings opportunities to Instacart Personal Shoppers. Instacart has become a lifeline for millions of people, and we’re building the team to help push our shopping cart forward. If you’re ready to do the best work of your life, come join our table. Instacart is a Flex First team There’s no one-size "
-      ],
-      "companyType": "product"
-    },
-    {
-      "id": "gh-instacart-8141535",
-      "title": "Senior Software Engineer II, Marketing Enablement & Technology",
-      "company": "Instacart",
-      "location": "Canada - Remote (ON, AB, BC, or NS Only)",
-      "tags": [
-        "Backend"
-      ],
-      "jobType": "Full-time",
-      "applyUrl": "https://instacart.careers/job/?gh_jid=8141535",
       "postedAt": "2026-12-02T18:34:16.000Z",
       "source": "Instacart careers",
       "description": [
